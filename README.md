@@ -46,7 +46,7 @@ NOTE: In case you want to allow the Pico(2) to control the PTT (*Push-To-Talk*) 
 ```
 git clone https://github.com/eleccoder/raspi-pico-aprs-tnc.git
 cd raspi-pico-aprs-tnc
-cmake -S . -B build   # For Pico2: cmake -S . -B build DPICO_BOARD=pico2
+cmake -S . -B build   # For Pico2: cmake -S . -B build -DPICO_BOARD=pico2
 cmake --build build
 ```
 
